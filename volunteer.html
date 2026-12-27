@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blue Economy Reserve – Coral Reef Conservation for Malaysia's Future.">
+  <title>Get Involved | Blue Economy Reserve</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo banner -->
+  <header class="banner">
+    <img src="images/logo.png" alt="Blue Economy Reserve logo: Save Our Coral Reefs, Protect &amp; Preserve">
+    <div>
+      <h1>Blue Economy Reserve</h1>
+      <p>Coral Reef Conservation for Malaysia's Future</p>
+    </div>
+    <a class="header-btn" href="volunteer.html">Volunteer</a>
+  </header>
+
+  <!-- Navigation bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="coral-reefs.html">Coral Reefs 101</a></li>
+      <li><a href="reef-health.html">Reef Health &amp; Threats</a></li>
+      <li><a href="programmes.html">Marine Parks &amp; Programmes</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="volunteer.html" class="active">Get Involved</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Get Involved</h2>
+    <p>You don't need money to help our reefs &ndash; just your time. Sign up below to join beach clean-ups,
+       reef monitoring and awareness activities.</p>
+
+    <form id="volunteer-form" action="#" method="post">
+      <fieldset>
+        <legend>Personal details</legend>
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" placeholder="012-3456789">
+
+        <label for="state">State</label>
+        <select id="state" name="state">
+          <option>Terengganu</option>
+          <option>Pahang</option>
+          <option>Sabah</option>
+          <option>Johor</option>
+          <option>Other</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Volunteer preferences</legend>
+        <p><strong>Activities you are interested in:</strong></p>
+        <div class="inline">
+          <input type="checkbox" id="a1" name="activity" value="cleanup"><label for="a1">Beach clean-up</label>
+          <input type="checkbox" id="a2" name="activity" value="monitoring"><label for="a2">Reef monitoring</label>
+          <input type="checkbox" id="a3" name="activity" value="awareness"><label for="a3">Awareness campaign</label>
+        </div>
+
+        <p><strong>Can you swim or snorkel?</strong></p>
+        <div class="inline">
+          <input type="radio" id="s1" name="swim" value="yes" required><label for="s1">Yes</label>
+          <input type="radio" id="s2" name="swim" value="no"><label for="s2">No</label>
+        </div>
+
+        <label for="message">Why do you want to join?</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </fieldset>
+
+      <button type="submit" class="btn">Submit</button>
+      <button type="reset" class="btn" style="background:#5b6b72">Reset</button>
+      <p id="form-msg" class="form-msg" aria-live="polite"></p>
+    </form>
+
+    <h2>FAQ</h2>
+    <h3>Do I need diving experience?</h3>
+    <p>No. Beach clean-ups and awareness campaigns are open to everyone. Reef monitoring may need swimming or snorkelling skills.</p>
+    <h3>Is there a fee?</h3>
+    <p>Our focus is on free activities. Some programmes run by partner organisations may have their own costs.</p>
+    <h3>Who can join?</h3>
+    <p>Anyone who cares about our oceans, especially students and young adults aged 18 to 35.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span class="year">2026</span> Blue Economy Reserve &middot; CSF3133 Web-Based User Interface Design &middot; Group 9, Universiti Malaysia Terengganu</p>
+    <p><a href="contact.html">Contact Us</a> &middot; <a href="volunteer.html">Volunteer</a> &middot; <a href="#">Back to top</a></p>
+  </footer>
+  <button id="to-top" class="to-top" aria-label="Back to top">&#8593;</button>
+  <script src="script.js"></script>
+</body>
+</html>

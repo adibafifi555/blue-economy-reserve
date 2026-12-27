@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blue Economy Reserve – Coral Reef Conservation for Malaysia's Future.">
+  <title>Gallery | Blue Economy Reserve</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Logo banner -->
+  <header class="banner">
+    <img src="images/logo.png" alt="Blue Economy Reserve logo: Save Our Coral Reefs, Protect &amp; Preserve">
+    <div>
+      <h1>Blue Economy Reserve</h1>
+      <p>Coral Reef Conservation for Malaysia's Future</p>
+    </div>
+    <a class="header-btn" href="volunteer.html">Volunteer</a>
+  </header>
+
+  <!-- Navigation bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="coral-reefs.html">Coral Reefs 101</a></li>
+      <li><a href="reef-health.html">Reef Health &amp; Threats</a></li>
+      <li><a href="programmes.html">Marine Parks &amp; Programmes</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="volunteer.html">Get Involved</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Gallery</h2>
+    <p>Watch the video and explore pictures of healthy reefs, bleached corals and reef life.</p>
+    <h3>Video</h3>
+    <!-- Video: "Coral Bleaching Explained - Why Corals Lose Their Colour" (The Coral Reef Research Hub) -->
+    <div class="video">
+      <video controls preload="metadata" poster="images/video-poster.jpg">
+        <source src="videos/coral-bleaching.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+        <a href="https://www.youtube.com/watch?v=7ZF62_X6plA" target="_blank" rel="noopener">Watch it on YouTube</a>.
+      </video>
+    </div>
+    <p class="video-link">Source: <a href="https://www.youtube.com/watch?v=7ZF62_X6plA" target="_blank" rel="noopener">The Coral Reef Research Hub on YouTube &rarr;</a></p>
+
+    <h3>Photo gallery</h3>
+    <p>Hover over a picture to enlarge it and see its caption. Click a picture to view it in full size.</p>
+    <div class="gallery">
+      <figure><img src="images/hero.jpg" alt="Healthy table and branching corals"><figcaption>Healthy table and branching corals</figcaption></figure>
+      <figure><img src="images/colourful-reef.jpg" alt="Colourful reef with fish"><figcaption>A colourful, healthy reef</figcaption></figure>
+      <figure><img src="images/soft-coral.jpg" alt="Soft corals with schools of fish"><figcaption>Soft corals and schools of fish</figcaption></figure>
+      <figure><img src="images/acropora.jpg" alt="Acropora coral"><figcaption>Acropora (branching) coral</figcaption></figure>
+      <figure><img src="images/reef-monitoring.jpg" alt="Divers doing coral conservation work"><figcaption>Coral conservation divers</figcaption></figure>
+      <figure><img src="images/esg-beach.jpg" alt="Young volunteers at the beach"><figcaption>Youth volunteers in action</figcaption></figure>
+    </div>
+
+    <!-- Lightbox (opened by script.js) -->
+    <div id="lightbox" class="lightbox" hidden>
+      <button class="lightbox-close" aria-label="Close">&times;</button>
+      <img src="" alt="">
+      <p></p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span class="year">2026</span> Blue Economy Reserve &middot; CSF3133 Web-Based User Interface Design &middot; Group 9, Universiti Malaysia Terengganu</p>
+    <p><a href="contact.html">Contact Us</a> &middot; <a href="volunteer.html">Volunteer</a> &middot; <a href="#">Back to top</a></p>
+  </footer>
+  <button id="to-top" class="to-top" aria-label="Back to top">&#8593;</button>
+  <script src="script.js"></script>
+</body>
+</html>
